@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.ibb.co/NpbWxVn/FGO-Ishtar.jpg" alt="Ishtar illustration" width="88%" />
+  <img src="./assets/Ishtar.jpg" alt="Ishtar illustration" width="88%" />
   <h1>Hi there, I'm Ash (@Gogeta999) 👋</h1>
   <p>Anime enthusiast • Lifelong learner • Code tinkerer • Stupid Trader </p>
 </div>
